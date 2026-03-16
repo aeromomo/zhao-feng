@@ -1,0 +1,493 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>赵枫 — 睿远基金合伙人 · 价值投资大师</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <style>
+    *,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+    :root{--bg:#050b14;--bg2:#0a1628;--bg3:#0f1e35;--card:#0d1e32;--card2:#122240;--border:rgba(255,255,255,.07);--border2:rgba(255,255,255,.12);--accent:#3b82f6;--accent2:#06b6d4;--accent3:#8b5cf6;--gold:#f59e0b;--gold2:#fbbf24;--text:#e2e8f0;--text2:#cbd5e1;--muted:#64748b;--muted2:#94a3b8;--tag-bg:rgba(59,130,246,.1);--tag-text:#93c5fd;--green:#10b981;--red:#ef4444;--radius:16px;--radius-sm:8px;--radius-lg:24px;--glow-blue:0 0 40px rgba(59,130,246,.25);--glow-gold:0 0 40px rgba(245,158,11,.2);--shadow-card:0 4px 24px rgba(0,0,0,.4),0 1px 4px rgba(0,0,0,.3);--transition:all .3s cubic-bezier(.4,0,.2,1)}
+    html{scroll-behavior:smooth}
+    body{background:var(--bg);color:var(--text);font-family:'Inter',-apple-system,BlinkMacSystemFont,"PingFang SC","Hiragino Sans GB","Microsoft YaHei","Segoe UI",sans-serif;font-size:15px;line-height:1.7;overflow-x:hidden}
+    a{color:var(--accent);text-decoration:none;transition:color .2s}a:hover{color:var(--accent2)}
+    ::-webkit-scrollbar{width:5px}::-webkit-scrollbar-track{background:var(--bg2)}::-webkit-scrollbar-thumb{background:linear-gradient(var(--accent),var(--accent3));border-radius:3px}
+    body::before{content:'';position:fixed;inset:0;z-index:0;background-image:linear-gradient(rgba(59,130,246,.03) 1px,transparent 1px),linear-gradient(90deg,rgba(59,130,246,.03) 1px,transparent 1px);background-size:50px 50px;pointer-events:none}
+    nav{position:fixed;top:0;left:0;right:0;z-index:100;background:rgba(5,11,20,.85);backdrop-filter:blur(20px) saturate(180%);border-bottom:1px solid var(--border);display:flex;align-items:center;justify-content:space-between;padding:0 40px;height:60px}
+    .nav-brand{font-weight:800;font-size:.95rem;letter-spacing:.02em;background:linear-gradient(135deg,var(--accent),var(--accent2));-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text}
+    .nav-links{display:flex;gap:8px;list-style:none}.nav-links a{color:var(--muted2);font-size:.82rem;letter-spacing:.02em;transition:var(--transition);padding:6px 14px;border-radius:8px}.nav-links a:hover{color:var(--text);background:rgba(255,255,255,.06)}
+    .nav-indicator{width:6px;height:6px;border-radius:50%;background:var(--green);box-shadow:0 0 8px var(--green);display:inline-block;margin-right:8px;animation:pulse-green 2s infinite}
+    @keyframes pulse-green{0%,100%{opacity:1}50%{opacity:.4}}
+    .container{max-width:1000px;margin:0 auto;padding:0 28px;position:relative;z-index:1}
+    section{padding:96px 0}section+section{border-top:1px solid var(--border)}
+    .section-label{display:inline-flex;align-items:center;gap:6px;background:var(--tag-bg);color:var(--tag-text);font-size:.68rem;font-weight:700;letter-spacing:.12em;text-transform:uppercase;padding:5px 14px;border-radius:20px;margin-bottom:12px;border:1px solid rgba(59,130,246,.2)}
+    .section-label::before{content:'';display:block;width:5px;height:5px;border-radius:50%;background:var(--accent2);box-shadow:0 0 6px var(--accent2)}
+    h2.section-title{font-size:2rem;font-weight:800;margin-bottom:8px;line-height:1.2;letter-spacing:-.02em;background:linear-gradient(135deg,var(--text),var(--text2));-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text}
+    .section-subtitle{color:var(--muted);font-size:.88rem;margin-bottom:48px;font-weight:400;letter-spacing:.02em}
+    #hero{min-height:100vh;display:flex;align-items:center;padding-top:60px;border-top:none;position:relative;overflow:hidden}
+    #hero::before{content:'';position:absolute;inset:0;z-index:0;background:radial-gradient(ellipse 80% 60% at 70% 40%,rgba(59,130,246,.15),transparent 60%),radial-gradient(ellipse 50% 70% at 5% 90%,rgba(6,182,212,.1),transparent 55%),radial-gradient(ellipse 40% 40% at 90% 10%,rgba(139,92,246,.08),transparent 50%),var(--bg)}
+    .hero-particles{position:absolute;inset:0;z-index:0;overflow:hidden}
+    .particle{position:absolute;border-radius:50%;background:var(--accent);opacity:0;animation:float-particle linear infinite}
+    @keyframes float-particle{0%{transform:translateY(100vh) scale(0);opacity:0}10%{opacity:.6}90%{opacity:.2}100%{transform:translateY(-20px) scale(1);opacity:0}}
+    .hero-inner{display:grid;grid-template-columns:1fr 420px;gap:64px;align-items:center;position:relative;z-index:1}
+    .hero-eyebrow{display:inline-flex;align-items:center;gap:8px;color:var(--accent2);font-size:.75rem;font-weight:600;letter-spacing:.12em;text-transform:uppercase;margin-bottom:20px;padding:6px 16px;border-radius:20px;background:rgba(6,182,212,.1);border:1px solid rgba(6,182,212,.2)}
+    h1.hero-name{font-size:clamp(2.8rem,6vw,4rem);font-weight:900;line-height:1.05;margin-bottom:8px;letter-spacing:-.03em}
+    .hero-name-cn{background:linear-gradient(135deg,#fff,var(--accent2));-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text}
+    .hero-name-en{color:var(--muted);font-size:1.15rem;font-weight:400;margin-bottom:24px;letter-spacing:.01em}
+    .hero-tags{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:36px}
+    .tag{display:inline-flex;align-items:center;gap:5px;background:rgba(255,255,255,.05);color:var(--text2);padding:5px 14px;border-radius:20px;font-size:.77rem;font-weight:500;border:1px solid var(--border2);transition:var(--transition)}
+    .tag:hover{background:rgba(255,255,255,.09);border-color:rgba(255,255,255,.2)}
+    .tag.accent{background:var(--tag-bg);color:var(--tag-text);border-color:rgba(59,130,246,.2)}
+    .tag.gold{background:rgba(245,158,11,.1);color:var(--gold2);border-color:rgba(245,158,11,.25)}
+    .tag.green{background:rgba(16,185,129,.1);color:#34d399;border-color:rgba(16,185,129,.25)}
+    .hero-stats{display:grid;grid-template-columns:repeat(4,1fr);gap:1px;background:var(--border);border:1px solid var(--border);border-radius:var(--radius);overflow:hidden}
+    .stat-item{background:rgba(255,255,255,.025);padding:18px 16px;text-align:center;transition:var(--transition)}
+    .stat-item:hover{background:rgba(255,255,255,.04)}
+    .stat-value{font-size:1.3rem;font-weight:800;letter-spacing:-.02em;background:linear-gradient(135deg,var(--accent),var(--accent2));-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text;display:block}
+    .stat-label{color:var(--muted);font-size:.68rem;margin-top:3px;font-weight:500;letter-spacing:.02em}
+    .hero-photo-card{position:relative}
+    .hero-photo-card::before{content:'';position:absolute;inset:-2px;background:linear-gradient(135deg,var(--accent),var(--accent2),var(--accent3));border-radius:calc(var(--radius-lg) + 2px);z-index:0;opacity:.5;animation:gradient-rotate 6s linear infinite}
+    @keyframes gradient-rotate{0%{filter:hue-rotate(0)}100%{filter:hue-rotate(360deg)}}
+    .hero-photo-inner{position:relative;z-index:1;background:var(--card2);border-radius:var(--radius-lg);overflow:hidden;box-shadow:var(--shadow-card),var(--glow-blue);animation:glow-pulse 4s ease-in-out infinite}
+    @keyframes glow-pulse{0%,100%{box-shadow:var(--shadow-card),0 0 30px rgba(59,130,246,.2)}50%{box-shadow:var(--shadow-card),0 0 60px rgba(59,130,246,.35)}}
+    .hero-photo-img{width:100%;height:320px;object-fit:cover;object-position:center top;display:block;filter:brightness(.95) contrast(1.05) saturate(1.1);transition:var(--transition)}
+    .hero-photo-card:hover .hero-photo-img{filter:brightness(1) contrast(1.05) saturate(1.15);transform:scale(1.02)}
+    .hero-photo-overlay{position:absolute;bottom:0;left:0;right:0;background:linear-gradient(to top,rgba(5,11,20,.95),rgba(5,11,20,.4) 60%,transparent);padding:24px 20px 20px}
+    .hero-photo-name{font-size:1.05rem;font-weight:700;color:#fff;margin-bottom:4px}
+    .hero-photo-role{font-size:.75rem;color:var(--accent2);font-weight:500;letter-spacing:.04em}
+    .hero-photo-badge{position:absolute;top:16px;right:16px;background:rgba(5,11,20,.8);backdrop-filter:blur(8px);border:1px solid var(--border2);border-radius:10px;padding:6px 12px;font-size:.68rem;font-weight:700;color:var(--accent2);letter-spacing:.06em;text-transform:uppercase}
+    .hero-photo-source{padding:12px 16px;background:rgba(0,0,0,.4);display:flex;align-items:center;gap:8px}
+    .hero-photo-source-dot{width:8px;height:8px;border-radius:50%;background:var(--accent);flex-shrink:0;box-shadow:0 0 6px var(--accent)}
+    .hero-photo-source-text{font-size:.7rem;color:var(--muted);flex:1}.hero-photo-source-text strong{color:var(--text2)}
+    .card{background:var(--card);border:1px solid var(--border);border-radius:var(--radius);padding:24px;transition:var(--transition);position:relative;overflow:hidden}
+    .card::before{content:'';position:absolute;inset:0;opacity:0;background:linear-gradient(135deg,rgba(59,130,246,.05),rgba(6,182,212,.03));transition:opacity .3s}
+    .card:hover::before{opacity:1}.card:hover{border-color:var(--border2);box-shadow:var(--shadow-card);transform:translateY(-2px)}
+    .card+.card{margin-top:14px}
+    .card-grid{display:grid;gap:16px}.card-grid.cols-2{grid-template-columns:repeat(auto-fit,minmax(300px,1fr))}.card-grid.cols-3{grid-template-columns:repeat(auto-fit,minmax(220px,1fr))}
+    .glass-card{background:rgba(255,255,255,.03);backdrop-filter:blur(12px);border:1px solid var(--border2);border-radius:var(--radius);padding:24px;transition:var(--transition)}
+    .glass-card:hover{background:rgba(255,255,255,.05);border-color:rgba(255,255,255,.18);transform:translateY(-2px);box-shadow:var(--shadow-card)}
+    .bio-text{font-size:.97rem;line-height:1.95;color:var(--text2)}.bio-text+.bio-text{margin-top:16px}
+    blockquote{border-left:3px solid var(--accent);background:var(--bg2);padding:18px 22px;border-radius:0 var(--radius-sm) var(--radius-sm) 0;margin:20px 0;font-style:italic;color:var(--text2)}
+    blockquote footer{color:var(--muted);font-size:.8rem;font-style:normal;margin-top:8px}
+    .info-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:1px;background:var(--border);border:1px solid var(--border);border-radius:var(--radius);overflow:hidden;margin:28px 0}
+    .info-cell{background:var(--card);padding:16px 20px;transition:var(--transition)}.info-cell:hover{background:var(--card2)}
+    .info-cell .label{color:var(--muted);font-size:.68rem;text-transform:uppercase;letter-spacing:.1em;margin-bottom:5px;font-weight:600}
+    .info-cell .value{font-size:.9rem;font-weight:500;color:var(--text)}
+    .timeline{position:relative;padding-left:36px}
+    .timeline::before{content:'';position:absolute;left:10px;top:8px;bottom:8px;width:2px;background:linear-gradient(to bottom,var(--accent),var(--accent3) 50%,transparent)}
+    .tl-item{position:relative;margin-bottom:32px}
+    .tl-dot{position:absolute;left:-30px;top:5px;width:16px;height:16px;border-radius:50%;background:var(--accent);border:2px solid var(--bg);box-shadow:0 0 12px rgba(59,130,246,.6)}
+    .tl-dot.gold{background:var(--gold);box-shadow:0 0 12px rgba(245,158,11,.6)}
+    .tl-dot.green{background:var(--green);box-shadow:0 0 12px rgba(16,185,129,.6)}
+    .tl-dot.purple{background:var(--accent3);box-shadow:0 0 12px rgba(139,92,246,.6)}
+    .tl-year{font-size:.68rem;font-weight:700;color:var(--accent2);letter-spacing:.1em;text-transform:uppercase;margin-bottom:4px}
+    .tl-title{font-size:.97rem;font-weight:700;margin-bottom:6px;color:var(--text)}
+    .tl-desc{color:var(--muted2);font-size:.84rem;line-height:1.65}
+    .fund-bar{background:linear-gradient(135deg,rgba(245,158,11,.06),rgba(251,191,36,.03));border:1px solid rgba(245,158,11,.15);border-radius:var(--radius);padding:22px 28px;display:flex;align-items:center;gap:28px;flex-wrap:wrap}
+    .fund-amount{font-size:1.6rem;font-weight:800;letter-spacing:-.02em;background:linear-gradient(135deg,var(--gold),var(--gold2));-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text}
+    .fund-detail{flex:1;min-width:200px}.fund-detail h4{font-size:.88rem;font-weight:700;margin-bottom:4px}.fund-detail p{color:var(--muted);font-size:.8rem}
+    .quotes-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:14px}
+    .quote-card{background:rgba(255,255,255,.025);border:1px solid var(--border);border-left:3px solid var(--accent);border-radius:0 var(--radius) var(--radius) 0;padding:20px;transition:var(--transition)}
+    .quote-card:hover{background:rgba(255,255,255,.04);transform:translateX(4px)}
+    .quote-text{font-size:.88rem;line-height:1.8;font-style:italic;margin-bottom:12px;color:var(--text2)}
+    .quote-attr{color:var(--muted);font-size:.73rem}
+    .chip-row{display:flex;flex-wrap:wrap;gap:8px;margin-top:16px}
+    .chip{background:rgba(255,255,255,.04);color:var(--muted2);border:1px solid var(--border);padding:4px 12px;border-radius:20px;font-size:.74rem;transition:var(--transition)}
+    .chip:hover{background:rgba(255,255,255,.07);border-color:var(--border2)}
+    .gallery{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
+    .gallery figure{margin:0;border-radius:14px;overflow:hidden;border:1px solid var(--border);background:var(--bg2);transition:var(--transition)}
+    .gallery figure:hover{border-color:var(--border2);transform:scale(1.02);box-shadow:var(--shadow-card)}
+    .gallery img{width:100%;height:220px;object-fit:cover;display:block}
+    .gallery figcaption{padding:10px 12px;font-size:.74rem;color:var(--muted)}
+    .news-item{display:flex;gap:16px;align-items:flex-start;background:var(--card);border:1px solid var(--border);border-radius:var(--radius);padding:18px 22px;transition:var(--transition)}
+    .news-item:hover{border-color:rgba(59,130,246,.25);transform:translateX(4px);box-shadow:-4px 0 24px rgba(59,130,246,.06)}
+    .news-source{font-size:.65rem;font-weight:800;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);background:rgba(255,255,255,.05);padding:4px 10px;border-radius:6px;white-space:nowrap;height:fit-content;border:1px solid var(--border)}
+    .news-body{flex:1}.news-title{font-weight:600;font-size:.9rem;margin-bottom:6px;color:var(--text)}
+    .news-meta{color:var(--muted);font-size:.76rem}.news-meta a{color:var(--accent);font-size:.73rem;font-weight:500}
+    .gradient-divider{height:1px;background:linear-gradient(90deg,transparent,var(--accent),var(--accent2),transparent);margin:40px 0;opacity:.3}
+    .reveal{opacity:0;transform:translateY(28px);transition:opacity .65s cubic-bezier(.4,0,.2,1),transform .65s cubic-bezier(.4,0,.2,1)}
+    .reveal.visible{opacity:1;transform:translateY(0)}
+    .reveal-delay-1{transition-delay:.1s}.reveal-delay-2{transition-delay:.2s}.reveal-delay-3{transition-delay:.3s}
+    footer{background:var(--bg2);border-top:1px solid var(--border);padding:56px 0 36px;position:relative;z-index:1}
+    .footer-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:36px;margin-bottom:40px}
+    .footer-col h4{color:var(--text);font-size:.82rem;font-weight:700;margin-bottom:14px;letter-spacing:.02em}
+    .footer-col ul{list-style:none}.footer-col li{margin-bottom:7px}.footer-col a{color:var(--muted);font-size:.79rem;transition:color .2s}.footer-col a:hover{color:var(--text2)}
+    .footer-bottom{border-top:1px solid var(--border);padding-top:22px;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:12px}
+    .footer-bottom p{color:var(--muted);font-size:.73rem}
+    @media(max-width:800px){.hero-inner{grid-template-columns:1fr;gap:40px}.hero-photo-card{order:-1;max-width:400px;margin:0 auto;width:100%}.hero-stats{grid-template-columns:repeat(2,1fr)}.gallery{grid-template-columns:1fr 1fr}}
+    @media(max-width:640px){nav{padding:0 20px}.nav-links{display:none}.container{padding:0 18px}section{padding:72px 0}h1.hero-name{font-size:2.4rem}h2.section-title{font-size:1.6rem}.timeline{padding-left:28px}.timeline::before{left:7px}.tl-dot{left:-23px}.fund-bar{flex-direction:column;gap:14px}.gallery{grid-template-columns:1fr}}
+  </style>
+</head>
+<body>
+
+<nav>
+  <div class="nav-brand"><span class="nav-indicator"></span>赵枫 · Zhao Feng</div>
+  <ul class="nav-links">
+    <li><a href="#bio">简介</a></li>
+    <li><a href="#fund">睿远基金</a></li>
+    <li><a href="#career">经历</a></li>
+    <li><a href="#philosophy">投资哲学</a></li>
+    <li><a href="#gallery">影像</a></li>
+    <li><a href="#news">新闻</a></li>
+  </ul>
+</nav>
+
+<!-- HERO -->
+<section id="hero">
+  <div class="hero-particles" id="particles"></div>
+  <div class="container">
+    <div class="hero-inner">
+      <div class="hero-text">
+        <div class="hero-eyebrow">💎 睿远基金 · Ruiyuan Fund Management</div>
+        <h1 class="hero-name"><span class="hero-name-cn">赵枫</span></h1>
+        <div class="hero-name-en">Zhao Feng · Partner & Fund Manager</div>
+        <div class="hero-tags">
+          <span class="tag accent">睿远基金合伙人</span>
+          <span class="tag accent">基金经理</span>
+          <span class="tag gold">🏆 金牛奖得主</span>
+          <span class="tag green">20年+投资经验</span>
+          <span class="tag">价值投资</span>
+        </div>
+        <div class="hero-stats">
+          <div class="stat-item"><span class="stat-value">20+</span><div class="stat-label">年投资经验</div></div>
+          <div class="stat-item"><span class="stat-value">百亿+</span><div class="stat-label">管理规模</div></div>
+          <div class="stat-item"><span class="stat-value">深度价值</span><div class="stat-label">投资风格</div></div>
+          <div class="stat-item"><span class="stat-value">长期主义</span><div class="stat-label">核心理念</div></div>
+        </div>
+      </div>
+      <div class="hero-photo-card">
+        <div class="hero-photo-inner">
+          <div style="position:relative;overflow:hidden">
+            <img class="hero-photo-img" src="https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?auto=format&fit=crop&w=800&q=80" alt="投资与市场" onerror="this.parentElement.innerHTML='<div style=\"height:320px;display:flex;align-items:center;justify-content:center;font-size:5rem;background:linear-gradient(135deg,#0d2a4a,#1a3a6b)\">📈</div>'"/>
+            <div class="hero-photo-overlay">
+              <div class="hero-photo-name">赵枫 · Zhao Feng</div>
+              <div class="hero-photo-role">睿远基金合伙人 · 基金经理</div>
+            </div>
+            <div class="hero-photo-badge">Value Investor</div>
+          </div>
+          <div class="hero-photo-source">
+            <div class="hero-photo-source-dot"></div>
+            <div class="hero-photo-source-text"><strong>深度价值投资</strong> · 长期持有 · 逆向思维</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- BIO -->
+<section id="bio">
+  <div class="container">
+    <div class="reveal">
+      <div class="section-label">人物简介</div>
+      <h2 class="section-title">赵枫其人</h2>
+      <p class="section-subtitle">Biography · Partner of Ruiyuan Fund Management</p>
+    </div>
+    <div class="card-grid cols-2">
+      <div class="reveal reveal-delay-1">
+        <p class="bio-text">
+          赵枫，<strong>睿远基金管理有限公司</strong>合伙人及基金经理，是中国公募基金行业中最受尊敬的价值投资践行者之一。
+          他拥有超过20年的证券从业经验，历经多轮牛熊转换，始终坚持深度研究、长期持有的投资理念。
+        </p>
+        <p class="bio-text">
+          赵枫早年在<strong>交银施罗德基金</strong>担任投资总监及基金经理，期间管理的多只基金长期业绩优异，
+          多次获得<strong>"金牛奖"</strong>等行业最高荣誉。他以研究驱动、注重安全边际、不追热点、敢于逆向投资闻名于业内。
+        </p>
+        <p class="bio-text">
+          2018年，赵枫加入陈光明创立的<strong>睿远基金</strong>，成为创始合伙人之一。
+          睿远基金以"价值投资、长期投资、责任投资"为核心理念，在中国公募基金行业中独树一帜，
+          发行产品常引发"百亿认购"的市场盛况。
+        </p>
+        <p class="bio-text">
+          赵枫管理的<strong>睿远均衡价值三年持有混合基金</strong>（2020年发行）是其代表作之一，
+          该基金在发行时创下超700亿元认购记录，最终按比例配售，充分体现了市场对赵枫投资能力的高度认可。
+        </p>
+      </div>
+      <div class="reveal reveal-delay-2">
+        <div class="quotes-grid" style="grid-template-columns:1fr">
+          <div class="quote-card">
+            <div class="quote-text">"投资最重要的是找到好的公司，以合理的价格买入，然后长期持有。"</div>
+            <div class="quote-attr">— 赵枫</div>
+          </div>
+          <div class="quote-card" style="border-left-color:var(--gold)">
+            <div class="quote-text">"我不太关注短期的市场波动，更关注企业长期的竞争优势和内在价值。"</div>
+            <div class="quote-attr">— 赵枫，公开采访</div>
+          </div>
+          <div class="quote-card" style="border-left-color:var(--green)">
+            <div class="quote-text">"安全边际是投资中最重要的概念。买的便宜，是对未来不确定性最好的保护。"</div>
+            <div class="quote-attr">— 赵枫，投资者交流</div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="info-grid reveal" style="margin-top:32px">
+      <div class="info-cell"><div class="label">中文姓名</div><div class="value">赵枫</div></div>
+      <div class="info-cell"><div class="label">英文姓名</div><div class="value">Zhao Feng</div></div>
+      <div class="info-cell"><div class="label">当前职务</div><div class="value">睿远基金合伙人 · 基金经理</div></div>
+      <div class="info-cell"><div class="label">前任职务</div><div class="value">交银施罗德投资总监</div></div>
+      <div class="info-cell"><div class="label">投资风格</div><div class="value">深度价值 · 逆向投资 · 长期持有</div></div>
+      <div class="info-cell"><div class="label">代表产品</div><div class="value">睿远均衡价值三年持有混合</div></div>
+    </div>
+  </div>
+</section>
+
+<!-- FUND -->
+<section id="fund">
+  <div class="container">
+    <div class="reveal">
+      <div class="section-label">公司介绍</div>
+      <h2 class="section-title">睿远基金 · Ruiyuan Fund</h2>
+      <p class="section-subtitle">"价值投资、长期投资、责任投资"</p>
+    </div>
+    <div class="card-grid cols-3 reveal" style="margin-bottom:24px">
+      <div class="glass-card" style="text-align:center">
+        <div style="font-size:1.8rem;margin-bottom:8px">🏛️</div>
+        <div style="font-weight:700;font-size:1rem">2018年成立</div>
+        <div style="color:var(--muted);font-size:.78rem;margin-top:4px">陈光明创立</div>
+      </div>
+      <div class="glass-card" style="text-align:center">
+        <div style="font-size:1.8rem;margin-bottom:8px">💰</div>
+        <div style="font-weight:700;font-size:1rem">千亿级管理规模</div>
+        <div style="color:var(--muted);font-size:.78rem;margin-top:4px">公募+专户</div>
+      </div>
+      <div class="glass-card" style="text-align:center">
+        <div style="font-size:1.8rem;margin-bottom:8px">🎯</div>
+        <div style="font-weight:700;font-size:1rem">价值投资标杆</div>
+        <div style="color:var(--muted);font-size:.78rem;margin-top:4px">中国公募行业</div>
+      </div>
+    </div>
+    <div class="fund-bar reveal" style="margin-bottom:24px">
+      <div>
+        <div class="fund-amount">超700亿认购</div>
+        <div style="color:var(--muted);font-size:.76rem;margin-top:4px">睿远均衡价值首日认购记录</div>
+      </div>
+      <div class="fund-detail">
+        <h4>市场影响力</h4>
+        <p>赵枫管理的均衡价值基金发行时引发市场轰动，超额认购近6倍，创下2020年公募基金发行纪录之一。</p>
+      </div>
+      <div><span class="tag gold">百亿配售</span></div>
+    </div>
+    <div class="card reveal">
+      <h3 style="margin-bottom:14px;font-size:.95rem;font-weight:700">🏆 核心特色</h3>
+      <ul style="list-style:none;display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:12px">
+        <li style="display:flex;gap:10px;align-items:flex-start"><span style="color:var(--gold);font-size:1rem">★</span><span>创始团队均为行业顶级投资人（陈光明、赵枫等）</span></li>
+        <li style="display:flex;gap:10px;align-items:flex-start"><span style="color:var(--gold);font-size:1rem">★</span><span>坚持"三年持有期"产品设计，引导长期投资文化</span></li>
+        <li style="display:flex;gap:10px;align-items:flex-start"><span style="color:var(--gold);font-size:1rem">★</span><span>管理费与业绩挂钩，利益与持有人深度绑定</span></li>
+        <li style="display:flex;gap:10px;align-items:flex-start"><span style="color:var(--gold);font-size:1rem">★</span><span>基金经理大额跟投，展现长期信心</span></li>
+        <li style="display:flex;gap:10px;align-items:flex-start"><span style="color:var(--gold);font-size:1rem">★</span><span>深度研究驱动，自下而上精选个股</span></li>
+        <li style="display:flex;gap:10px;align-items:flex-start"><span style="color:var(--gold);font-size:1rem">★</span><span>ESG责任投资理念，关注企业社会价值</span></li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- CAREER -->
+<section id="career">
+  <div class="container">
+    <div class="reveal">
+      <div class="section-label">职业经历</div>
+      <h2 class="section-title">职业时间线</h2>
+      <p class="section-subtitle">Career Timeline</p>
+    </div>
+    <div class="timeline reveal">
+      <div class="tl-item">
+        <div class="tl-dot"></div>
+        <div class="tl-year">早年</div>
+        <div class="tl-title">证券行业入行</div>
+        <div class="tl-desc">进入证券投资行业，开始积累研究与投资经验。先后在多家金融机构从事研究与投资工作。</div>
+      </div>
+      <div class="tl-item">
+        <div class="tl-dot gold"></div>
+        <div class="tl-year">交银施罗德时期</div>
+        <div class="tl-title">基金经理 → 投资总监</div>
+        <div class="tl-desc">在交银施罗德基金担任基金经理和投资总监，管理多只主动权益基金。期间建立了深度价值投资的核心方法论，多次获得金牛奖等行业最高荣誉。</div>
+      </div>
+      <div class="tl-item">
+        <div class="tl-dot green"></div>
+        <div class="tl-year">2018</div>
+        <div class="tl-title">加入睿远基金 · 创始合伙人</div>
+        <div class="tl-desc">与陈光明共同创立睿远基金管理有限公司，成为创始合伙人之一。睿远以"价值投资"为核心定位，迅速成为中国公募行业标杆。</div>
+      </div>
+      <div class="tl-item">
+        <div class="tl-dot purple"></div>
+        <div class="tl-year">2020年2月</div>
+        <div class="tl-title">睿远均衡价值基金发行 · 超700亿认购</div>
+        <div class="tl-desc">赵枫管理的睿远均衡价值三年持有混合基金首日认购超700亿元，创下当年公募发行纪录。赵枫以个人资金大额跟投，彰显长期信心。</div>
+      </div>
+      <div class="tl-item">
+        <div class="tl-dot"></div>
+        <div class="tl-year">2020–2026</div>
+        <div class="tl-title">持续深耕 · 穿越牛熊</div>
+        <div class="tl-desc">在2021年核心资产泡沫、2022–2023年市场深度调整、2024–2025年结构性行情中，坚持价值投资方法论，注重组合安全边际和长期回报。</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PHILOSOPHY -->
+<section id="philosophy">
+  <div class="container">
+    <div class="reveal">
+      <div class="section-label">投资哲学</div>
+      <h2 class="section-title">投资方法论</h2>
+      <p class="section-subtitle">Investment Philosophy</p>
+    </div>
+    <div class="card-grid cols-3 reveal" style="margin-bottom:24px">
+      <div class="card" style="border-top:3px solid var(--accent)">
+        <div style="font-size:1.4rem;margin-bottom:10px">🔍</div>
+        <h4 style="margin-bottom:8px;font-weight:700">深度研究</h4>
+        <p style="color:var(--muted2);font-size:.82rem;line-height:1.75">自下而上精选个股<br/>深入产业链调研<br/>重视企业基本面<br/>拒绝追逐市场热点</p>
+      </div>
+      <div class="card" style="border-top:3px solid var(--accent2)">
+        <div style="font-size:1.4rem;margin-bottom:10px">🛡️</div>
+        <h4 style="margin-bottom:8px;font-weight:700">安全边际</h4>
+        <p style="color:var(--muted2);font-size:.82rem;line-height:1.75">合理估值买入<br/>留足安全空间<br/>控制下行风险<br/>宁可错过不做错</p>
+      </div>
+      <div class="card" style="border-top:3px solid var(--accent3)">
+        <div style="font-size:1.4rem;margin-bottom:10px">⏳</div>
+        <h4 style="margin-bottom:8px;font-weight:700">长期持有</h4>
+        <p style="color:var(--muted2);font-size:.82rem;line-height:1.75">以三年为投资视角<br/>与优质企业共成长<br/>低换手率<br/>复利思维</p>
+      </div>
+    </div>
+    <div class="card-grid cols-2 reveal">
+      <div class="card" style="border-top:3px solid var(--gold)">
+        <div style="font-size:1.4rem;margin-bottom:10px">🔄</div>
+        <h4 style="margin-bottom:8px;font-weight:700">逆向投资</h4>
+        <p style="color:var(--muted2);font-size:.82rem;line-height:1.75">市场恐慌时寻找机会<br/>市场疯狂时保持冷静<br/>独立思考，不随大流</p>
+      </div>
+      <div class="card" style="border-top:3px solid var(--green)">
+        <div style="font-size:1.4rem;margin-bottom:10px">⚖️</div>
+        <h4 style="margin-bottom:8px;font-weight:700">均衡配置</h4>
+        <p style="color:var(--muted2);font-size:.82rem;line-height:1.75">行业适度分散<br/>个股集中精选<br/>动态调整仓位<br/>平衡风险与收益</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- GALLERY -->
+<section id="gallery">
+  <div class="container">
+    <div class="reveal">
+      <div class="section-label">影像与场景</div>
+      <h2 class="section-title">投资世界</h2>
+      <p class="section-subtitle">Visual · Investment World</p>
+    </div>
+    <div class="gallery reveal">
+      <figure>
+        <img src="https://images.unsplash.com/photo-1590283603385-17ffb3a7f29f?auto=format&fit=crop&w=800&q=80" alt="金融市场"/>
+        <figcaption>资本市场 · 价值发现</figcaption>
+      </figure>
+      <figure>
+        <img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&w=800&q=80" alt="数据分析"/>
+        <figcaption>深度研究 · 数据驱动</figcaption>
+      </figure>
+      <figure>
+        <img src="https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&w=800&q=80" alt="企业研究"/>
+        <figcaption>产业调研 · 企业拜访</figcaption>
+      </figure>
+      <figure>
+        <img src="https://images.unsplash.com/photo-1559526324-4b87b5e36e44?auto=format&fit=crop&w=800&q=80" alt="长期视角"/>
+        <figcaption>长期视角 · 穿越周期</figcaption>
+      </figure>
+      <figure>
+        <img src="https://images.unsplash.com/photo-1507679799987-c73779587ccf?auto=format&fit=crop&w=800&q=80" alt="专业投资人"/>
+        <figcaption>专业精神 · 持续精进</figcaption>
+      </figure>
+      <figure>
+        <img src="https://images.unsplash.com/photo-1444653614773-995cb1ef9efa?auto=format&fit=crop&w=800&q=80" alt="上海金融"/>
+        <figcaption>上海 · 中国资管中心</figcaption>
+      </figure>
+    </div>
+  </div>
+</section>
+
+<!-- NEWS -->
+<section id="news">
+  <div class="container">
+    <div class="reveal">
+      <div class="section-label">媒体与荣誉</div>
+      <h2 class="section-title">新闻报道与荣誉</h2>
+      <p class="section-subtitle">Media Coverage & Awards</p>
+    </div>
+    <div style="display:flex;flex-direction:column;gap:10px" class="reveal">
+      <div class="news-item">
+        <div class="news-source">金牛奖</div>
+        <div class="news-body">
+          <div class="news-title">多次荣获中国基金业"金牛奖"</div>
+          <div class="news-meta">中国基金业最高荣誉 · 交银施罗德及睿远基金任期内</div>
+        </div>
+      </div>
+      <div class="news-item">
+        <div class="news-source">财经媒体</div>
+        <div class="news-body">
+          <div class="news-title">睿远均衡价值首日认购超700亿，赵枫个人大额跟投</div>
+          <div class="news-meta">2020年2月 · 创公募基金发行纪录</div>
+        </div>
+      </div>
+      <div class="news-item">
+        <div class="news-source">行业评价</div>
+        <div class="news-body">
+          <div class="news-title">"中国公募基金行业最纯粹的价值投资者之一"</div>
+          <div class="news-meta">业内评价 · 深度研究型基金经理代表</div>
+        </div>
+      </div>
+      <div class="news-item">
+        <div class="news-source">投资者信</div>
+        <div class="news-body">
+          <div class="news-title">赵枫定期发布持有人信，阐述投资逻辑与市场观点</div>
+          <div class="news-meta">透明沟通 · 长期陪伴持有人</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-col">
+        <h4>关于本页</h4>
+        <ul>
+          <li><a href="#bio">人物简介</a></li>
+          <li><a href="#fund">睿远基金</a></li>
+          <li><a href="#career">职业经历</a></li>
+          <li><a href="#philosophy">投资哲学</a></li>
+          <li><a href="#gallery">影像</a></li>
+          <li><a href="#news">新闻荣誉</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>相关链接</h4>
+        <ul>
+          <li><a href="https://www.foresightfund.com" target="_blank">睿远基金官网</a></li>
+          <li><a href="https://fund.eastmoney.com/" target="_blank">天天基金网</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>免责声明</h4>
+        <ul>
+          <li>本页内容基于公开信息整理</li>
+          <li>仅供研究参考</li>
+          <li>不构成任何投资建议</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>资料整理：2026年3月 · 数据来自公开互联网来源</p>
+      <p style="background:linear-gradient(90deg,var(--accent),var(--accent2));-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text;font-size:.75rem;font-weight:700">赵枫 · 睿远基金 · Ruiyuan Fund</p>
+    </div>
+  </div>
+</footer>
+
+<script>
+(function(){const c=document.getElementById('particles');const n=35;const colors=['#3b82f6','#06b6d4','#8b5cf6','#10b981'];for(let i=0;i<n;i++){const p=document.createElement('div');p.className='particle';const size=Math.random()*3+1;const duration=Math.random()*15+10;const delay=Math.random()*-20;const x=Math.random()*100;const color=colors[Math.floor(Math.random()*colors.length)];p.style.cssText=`width:${size}px;height:${size}px;left:${x}%;background:${color};animation-duration:${duration}s;animation-delay:${delay}s;box-shadow:0 0 ${size*2}px ${color}`;c.appendChild(p)}})();
+const ro=new IntersectionObserver(e=>{e.forEach(x=>{if(x.isIntersecting){x.target.classList.add('visible');ro.unobserve(x.target)}})},{threshold:.06,rootMargin:'0px 0px -40px 0px'});document.querySelectorAll('.reveal').forEach(el=>ro.observe(el));
+const secs=document.querySelectorAll('section[id]');const navLinks=document.querySelectorAll('.nav-links a');
+window.addEventListener('scroll',()=>{let cur='';secs.forEach(s=>{if(scrollY>=s.offsetTop-100)cur=s.id});navLinks.forEach(a=>{const active=a.getAttribute('href')==='#'+cur;a.style.color=active?'var(--text)':'';a.style.background=active?'rgba(255,255,255,.07)':''})},{passive:true});
+window.addEventListener('scroll',()=>{document.querySelector('nav').style.boxShadow=scrollY>10?'0 4px 24px rgba(0,0,0,.4)':'none'},{passive:true});
+</script>
+</body>
+</html>
